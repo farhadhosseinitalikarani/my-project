@@ -6,7 +6,8 @@ public class RecurringTask extends Task {
 
     private int repeatIntervalDays;
 
-    public RecurringTask(String title, String description, LocalDate duedate, TaskPriority priority, int repeatIntervalDays) {
+    public RecurringTask(String title, String description, LocalDate duedate, TaskPriority priority,
+            int repeatIntervalDays) {
         super(title, description, duedate, priority);
         this.repeatIntervalDays = repeatIntervalDays;
     }
